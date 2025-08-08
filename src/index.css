@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #0D1117;
+  overflow-x: hidden;
+}
+
+/* Grid pattern background */
+.grid-bg {
+  background-image: 
+    linear-gradient(rgba(34, 197, 94, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 197, 94, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+/* Solid card styles */
+.solid-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.solid-border {
+  border: 2px solid #10B981;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Solid glow effects */
+.solid-glow {
+  box-shadow: 
+    0 4px 20px rgba(16, 185, 129, 0.3);
+}
+
+.solid-glow-hover:hover {
+  box-shadow: 
+    0 8px 30px rgba(16, 185, 129, 0.4);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Solid text */
+.accent-text {
+  color: #10B981;
+}
+
+/* Profile image glow */
+.profile-glow {
+  box-shadow: 
+    0 4px 20px rgba(16, 185, 129, 0.3);
+}
+
+/* Skill badge hover effect */
+.skill-badge:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 
+    0 10px 30px rgba(16, 185, 129, 0.3);
+}
+
+/* Button solid */
+.btn-solid {
+  background: #10B981;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-solid::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+/* Advanced animations */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.btn-solid:hover::before {
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+  left: 100%;
+@keyframes rotateIn {
+  from {
+    opacity: 0;
+    transform: rotate(-10deg) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+}
+}
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.btn-solid:hover {
+.slide-in-left {
+  animation: slideInLeft 0.8s ease-out forwards;
+}
+  background: #059669;
+.slide-in-right {
+  animation: slideInRight 0.8s ease-out forwards;
+}
+  transform: translateY(-2px);
+.scale-in {
+  animation: scaleIn 0.6s ease-out forwards;
+}
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.4);
+.rotate-in {
+  animation: rotateIn 0.7s ease-out forwards;
+}
+}
+.bounce-in {
+  animation: bounceIn 0.8s ease-out forwards;
+}
+
+/* Navbar solid */
+.float-animation {
+  animation: float 3s ease-in-out infinite;
+}
+.nav-solid {
+/* Staggered animation delays */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+.stagger-6 { animation-delay: 0.6s; }
+.stagger-7 { animation-delay: 0.7s; }
+.stagger-8 { animation-delay: 0.8s; }
+  background: rgba(13, 17, 23, 0.9);
+/* Hover effects */
+.hover-lift:hover {
+  transform: translateY(-8px) scale(1.02);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+.hover-glow:hover {
+  box-shadow: 
+    0 0 30px rgba(16, 185, 129, 0.4),
+    0 0 60px rgba(245, 158, 11, 0.3);
+  transition: all 0.3s ease;
+}
+}
+.hover-rotate:hover {
+  transform: rotate(5deg) scale(1.05);
+  transition: all 0.3s ease;
+}
